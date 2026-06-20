@@ -34,6 +34,9 @@
 
 ### Virtual screening & Docking & Molecular interaction
 
+- [ ] [Frolova, D., Daulbaev, T., Sevriugov, E., Nikolenko, S. A., Ivankov, D. N., Oseledets, I., & Pak, M. A. (2025). \
+  Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking. arXiv preprint arXiv:2510.14586.](https://arxiv.org/abs/2510.14586)
+
 - [ ] [Ganea, O. E., Huang, X., Bunne, C., Bian, Y., Barzilay, R., Jaakkola, T., & Krause, A. (2021). \
   Independent SE (3)-Equivariant Models for End-to-End Rigid Protein Docking. arXiv preprint arXiv:2111.07786.](https://arxiv.org/abs/2111.07786)
 
