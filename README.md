@@ -90,5 +90,7 @@ AAAI 2021 Tutorial Artificial Intelligence for Drug Discovery](https://deepgraph
 
 ## Open Source Libraries & Platforms
 
+- [ ] [LigandPro Team. \
+Bento: A benchmark repository for protein-ligand docking methods.](https://github.com/LigandPro/Bento)
 - [ ] [Tencent Holdings Ltd. (2020). \
 The iDrug platform.](https://drug.ai.tencent.com/en)
