@@ -90,5 +90,7 @@ AAAI 2021 Tutorial Artificial Intelligence for Drug Discovery](https://deepgraph
 
 ## Open Source Libraries & Platforms
 
+- [ ] [LigandPro Team. \
+HEDGEHOG: Stage-based evaluation pipeline for generative molecular design.](https://github.com/LigandPro/hedgehog)
 - [ ] [Tencent Holdings Ltd. (2020). \
 The iDrug platform.](https://drug.ai.tencent.com/en)
